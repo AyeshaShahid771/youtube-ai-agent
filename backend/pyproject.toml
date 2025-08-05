@@ -1,0 +1,36 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ayesha_Shahid",email = "164547404+AyeshaShahid771@users.noreply.github.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "fastapi (>=0.116.1,<0.117.0)",
+    "uvicorn (>=0.35.0,<0.36.0)",
+    "langchain (>=0.3.27,<0.4.0)",
+    "langgraph (>=0.6.2,<0.7.0)",
+    "google-generativeai>=0.8.0",
+    "langchain-google-genai>=2.0.0,<2.1.8",
+    "langchain-community>=0.3.27",
+    "pymupdf (>=1.26.3,<2.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "pinecone (>=3.0.0,<4.0.0)",
+    "requests>=2.31.0",
+    "python-multipart>=0.0.6",
+    "python-calendar>=1.0.0",
+    "twilio>=8.0.0",
+    "pydub>=0.25.1",
+    "speechrecognition>=3.10.0",
+    "groq (>=0.30.0,<0.31.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+[tool.poetry]
+package-mode = false
